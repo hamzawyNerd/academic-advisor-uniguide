@@ -1,0 +1,6 @@
+streamlit
+google-genai
+numpy
+python-docx
+python-dotenv
+pytest
