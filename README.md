@@ -83,7 +83,7 @@ academic-advisor-uniguide/
 Clone the repository and enter its directory:
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/academic-advisor-uniguide.git
+git clone https://github.com/hamzawyNerd/academic-advisor-uniguide.git
 cd academic-advisor-uniguide
 ```
 
